@@ -4,6 +4,7 @@ This repository provides the installation setup for Team ViGIR software. As Team
 * Robots
 * Simulators
 * Software Components
+
 We try to make installation painless, while at the same time providing flexibility.
 
 # Prerequisites
