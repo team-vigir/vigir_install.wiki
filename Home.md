@@ -1,3 +1,5 @@
+_**Disclaimer: This wiki page is a work in progress and used for internal testing.**_
+
 # Overview
 
 This repository provides the installation setup for Team ViGIR software. As Team ViGIR software is comprised of many different components for different aspects of humanoid disaster response (perception, planning, behavior control etc.) and can be used with different robot systems, there are multiple options for installation, providing different combinations of
