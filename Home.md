@@ -15,7 +15,7 @@ We try to make installation painless, while at the same time providing flexibili
 * **ROS Version:** ROS Indigo
  * Install ROS as described in the [ROS Indigo installation instructions](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
-# Installation
+# Common Installation
 * Open a terminal ,create a folder for the workspace (for instance in below your home folder) and enter the folder
 ```
 mkdir vigir_repo
