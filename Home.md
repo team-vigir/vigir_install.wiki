@@ -30,6 +30,10 @@ git clone https://github.com/team-vigir/vigir_install.git . -b refactor_thor_com
 ```
 ./install.sh
 ```
+* Source the workspace setup as described in the terminal and run a
+```
+vigir make
+```
 
 # Install Options
 
