@@ -30,3 +30,8 @@ git clone https://github.com/team-vigir/vigir_install.git . -b refactor_thor_com
 ```
 ./install.sh
 ```
+
+# Install Options
+
+As mentioned previously, our software can be used with different robots and simulation environments. We therefore provide instructions for installing different setups below:
+*  [[Install using IHMC controller and simulation support|install_ihmc_controller_and_simulation]]
