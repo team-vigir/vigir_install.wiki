@@ -24,7 +24,7 @@ cd vigir_repo
 
 * Clone the install repository
 ```
-git clone https://github.com/team-vigir/vigir_install.git . -b refactor_thor_commonality
+git clone https://github.com/team-vigir/vigir_install.git .
 ```
 * Run the install script.
 ```
