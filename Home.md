@@ -39,4 +39,6 @@ vigir make
 
 As mentioned previously, our software can be used with different robots and simulation environments. We therefore provide instructions for installing different setups below:
 *  [[Install basic onboard software|Install-basic-onboard-software]]
-*  [[Install using IHMC controller and simulation support|install_ihmc_controller_and_simulation]]
+ * Install just onboard software with no robot specific packages
+*  [[Install onboard software with Atlas specific  packages |Install-basic-onboard-software-with-Atlas]]
+*  [[Install using IHMC controller and simulation support|Install-ihmc-controller-and-simulation]]
