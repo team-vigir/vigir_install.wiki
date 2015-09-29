@@ -14,6 +14,8 @@ We try to make installation painless, while at the same time providing flexibili
 * **Operating System:** The supported platform for installation is Ubuntu 14.04/64 Bit.
 * **ROS Version:** ROS Indigo
  * Install ROS as described in the [ROS Indigo installation instructions](http://wiki.ros.org/indigo/Installation/Ubuntu)
+* **Simulator:** drcsim
+ * Install as described in the [drcsim installation instructions](https://bitbucket.org/osrf/drcsim/wiki/DRC/Install)
 
 # Common Installation
 * Open a terminal ,create a folder for the workspace (for instance in below your home folder) and enter the folder
