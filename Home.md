@@ -18,7 +18,7 @@ We try to make installation painless, while at the same time providing flexibili
  * Install as described in the [drcsim installation instructions](https://bitbucket.org/osrf/drcsim/wiki/DRC/Install)
 
 # Common Installation
-* Make sure you do not have a ROS workspace setup sourced in your terminal. Otherwise you might accidentally [create a an overlay](http://wiki.ros.org/catkin/Tutorials/workspace_overlaying) in the following steps. This could have unintended side-effects.
+* Make sure you **do not have** a ROS workspace **setup sourced** in your terminal (e.g., .bashrc). Otherwise you might accidentally [create a an overlay](http://wiki.ros.org/catkin/Tutorials/workspace_overlaying) in the following steps. This could have unintended side-effects.
 * Open a terminal ,create a folder for the workspace (for instance in below your home folder) and enter the folder
 ```
 mkdir vigir_repo
