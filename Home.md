@@ -45,5 +45,5 @@ As mentioned previously, our software can be used with different robots and simu
  * Install just onboard software with no robot specific packages
 *  [[Install onboard software with Atlas specific  packages |Install-basic-onboard-software-with-Atlas]]
 *  [[Install using Atlas with IHMC controller and simulation support|Install-ihmc-controller-and-simulation]]
-*  [[Install full ViGIR setup with Thor-MANG robot for (gazebo simulation)|Install-thor-mang-vigir-gazebo]]
-*  [[Install full ViGIR setup with Atlas proprietary software (drcsim simulation)|Install-vigir-with-atlas-proprietary_software]]
+*  [[Install full ViGIR setup with Thor-MANG robot using gazebo simulation|Install-thor-mang-vigir-gazebo]]
+*  [[Install full ViGIR setup with Atlas proprietary software using drcsim simulation|Install-vigir-with-atlas-proprietary_software]]
