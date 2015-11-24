@@ -5,7 +5,7 @@ The following assumes you followed the common install instructions [[here|Home]]
 roscd
 ../rosinstall/install_scripts/install_thor_mang_all.sh
 ```
-Note there might a reported issue due to Gazebo2 package not being installable. You can safely ignore this.
+Note there might be a reported issue due to Gazebo2 package not being installable. You can safely ignore this.
 * Build
 ```
 vigir make
