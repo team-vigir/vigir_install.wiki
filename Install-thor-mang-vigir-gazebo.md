@@ -1,4 +1,4 @@
-The following assumes you followed the common install instructions [[here|Home]]. This installation installs onboard software, OCS (Operator Control Station) and Thor-Mang specific robot model and gazebo simulation packages.
+The following assumes you followed the common install instructions [[here|Home]]. This installation installs onboard software, OCS (Operator Control Station) and Thor-Mang specific robot model and gazebo simulation packages. After install, everyting shown in this [manipulation demo video](https://www.youtube.com/watch?v=6fS89HGPEf4) can be reproduced.
 
 * Run the install script:
 ```
