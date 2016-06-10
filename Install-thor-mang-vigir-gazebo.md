@@ -11,5 +11,16 @@ Note there might be a reported issue due to Gazebo2 package not being installabl
 vigir make
 ```
 
+* Run (terminal 1)
+```
+roslaunch thor_mang_gazebo start_thor_mang_default_all_onboard.launch world:=worlds/cylinder_on_table.world
+```
+
+* Run (terminal 2)
+```
+roslaunch thor_mang_ocs thor_mang_ocs.launch
+```
+
+
 
 If you want to use the FlexBE Chrome app, you also have to follow [these instructions](https://github.com/team-vigir/flexbe_behavior_engine/wiki/Chrome-App-Setup).
